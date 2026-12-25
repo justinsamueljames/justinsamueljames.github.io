@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Justin Samuel James | Director, Editor, Composer, Author</title>
+<meta name="description" content="Films, music and writing by Justin Samuel James: director, editor, composer and producer, and author of Looking Past the Render.">
+<meta name="theme-color" content="#0f2e27">
+<meta property="og:title" content="Justin Samuel James">
+<meta property="og:description" content="Director. Editor. Composer and producer. Author.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://justinsamueljames.github.io/">
+<meta property="og:image" content="https://justinsamueljames.github.io/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://justinsamueljames.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f2e27'/%3E%3Cpath d='M12 9l11 7-11 7z' fill='%23f0ebdd'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Antonio:wght@200..500&family=Hanken+Grotesk:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<a class="skip" href="#film">Skip to the work</a>
+
+<header class="nav" id="nav">
+  <a class="nav-name" href="#top">Justin Samuel James</a>
+  <nav class="nav-links" aria-label="Main"><a href="#film">Film</a><a href="#music">Music</a><a href="#book">Book</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="sheet" aria-label="Open menu"><i></i><i></i></button>
+</header>
+<div class="sheet" id="sheet" inert>
+  <nav aria-label="Menu"><a href="#film">Film</a><a href="#music">Music</a><a href="#book">Book</a><a href="#companies">Companies</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</div>
+
+<main id="top">
+  <section class="hero" id="hero" data-role="director">
+    <h1 class="name" id="name" aria-label="Justin Samuel James"><span aria-hidden="true"><b>Justin</b></span> <span aria-hidden="true"><b>Samuel James</b></span></h1>
+    <img class="figure" src="assets/portrait-cut.png" width="1254" height="1254" alt="Justin Samuel James, seated, in a white shirt with rolled sleeves" fetchpriority="high">
+    <div class="hero-foot">
+      <ul class="roles">
+        <li><a href="#film" data-role="director" class="lead">Director</a></li>
+        <li><a href="#film" data-role="editor">Editor</a></li>
+        <li><a href="#music" data-role="music">Composer &amp; Producer</a></li>
+        <li><a href="#book" data-role="author">Author</a></li>
+      </ul>
+      <div class="pip" aria-hidden="true">
+        <video data-loop data-for="director" data-src="directed" poster="assets/directed.jpg" muted loop playsinline preload="metadata"></video>
+        <video data-loop data-for="editor" data-src="edited" poster="assets/edited.jpg" muted loop playsinline preload="none"></video>
+        <video data-loop data-for="music" data-src="tere-dance" poster="assets/tere-dance.jpg" muted loop playsinline preload="none"></video>
+        <img data-for="author" src="assets/cover-front.jpg" alt="">
+      </div>
+    </div>
+    <button class="motion" id="motion">Pause motion</button>
+  </section>
+
+  <section class="ink" id="film">
+    <div class="wrap statement"><p data-in>More than 17 years in film and music, across over 2,500 productions.</p></div>
+
+    <div class="reel" id="reel">
+      <div class="reel-pin">
+        <div class="reel-frame" id="reelFrame"><video data-loop data-src="theni-reel" data-tall="theni-reel-tall" poster="assets/theni-reel.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video></div>
+        <div class="reel-text" id="reelText">
+          <div><h2>Theni Launch</h2><p>Bhima Jewellery. Directed and edited. Music composed and produced by Justin Samuel James, with Benjamin Joe as co&#8209;composer.</p></div>
+          <button class="btn light" data-film="S3d9P2W-HTU">Watch the film<i class="ic play"></i></button>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap"><h2 class="big" data-in>Selected films</h2></div>
+    <div class="stack" id="stack"></div>
+
+    <div class="wrap square">
+      <div class="square-text">
+        <p class="soft">Hyatt Regency Trivandrum</p>
+        <h2 class="big" data-in>Signature Cocktails</h2>
+        <p>Directed and edited.</p>
+        <p class="row"><button class="btn light" data-film="Xw6BIhKKKeM">Watch the film<i class="ic play"></i></button></p>
+      </div>
+      <button class="square-frame" data-film="Xw6BIhKKKeM" aria-label="Watch Signature Cocktails"><video data-loop data-src="signature-cocktails" poster="assets/signature-cocktails.jpg" muted loop playsinline preload="none"></video></button>
+    </div>
+
+    <div class="wrap index-wrap">
+      <div class="index-head"><h2 class="big" data-in>The films</h2><div class="pills" id="filters" role="group" aria-label="Filter films"></div></div>
+      <div class="index" id="index"></div>
+      <button class="btn line" id="moreFilms"></button>
+      <noscript><p><a href="https://www.youtube.com/playlist?list=PLxnmZNVGkyc44hrw4OzZ7dREf9LCbPdag">Watch the films on YouTube</a></p></noscript>
+    </div>
+  </section>
+
+  <section class="pitch card" id="fifa-section">
+    <div class="wrap">
+      <div class="fifa-head">
+        <h2 class="big" data-in>Ten films from a football&#8209;mad Kerala</h2>
+        <p>Official work for the 2022 FIFA World Cup, made for Viacom18.</p>
+      </div>
+      <div class="fifa">
+        <button class="screen" id="screen"><span class="shots" id="shots"></span><span class="disc"><i class="ic play"></i></span></button>
+        <ul class="titles" id="fifa"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="crimson card" id="music">
+    <div class="wrap">
+      <div class="music-top">
+        <h2 class="huge" data-in>Music</h2>
+        <p>Original songs, music for ad films, band sessions and covers.</p>
+      </div>
+      <article class="latest" data-in>
+        <button class="latest-frame" id="latestPlay" aria-label="Play Tere Liye"><video data-loop data-src="tere-dance" poster="assets/tere-dance.jpg" muted loop playsinline preload="none"></video><span class="disc"><i class="ic play"></i></span></button>
+        <div class="latest-text">
+          <p class="soft">Latest release, Mindcraft Records</p>
+          <h3>Tere Liye</h3>
+          <p>Kaadhangal Thaandi. Composed, produced and written by Arvind Mahadevan and Justin Samuel James. Sung by Reshma Raghavendra and Asit Tripathy. Film directed and edited by Justin Samuel James.</p>
+          <p class="row"><a class="btn light" href="https://open.spotify.com/track/2GJcrMi1PNDOzg05QXiY3M">Listen on Spotify<i class="ic out"></i></a><a class="btn line" href="https://www.youtube.com/watch?v=u1MAUhL6oMg">Watch on YouTube<i class="ic out"></i></a></p>
+        </div>
+      </article>
+      <div class="pills" id="tabs" role="tablist" aria-label="Music collections"></div>
+      <div id="tracks" role="tabpanel" tabindex="-1"></div>
+    </div>
+  </section>
+
+  <section class="paper card" id="book">
+    <div class="wrap book">
+      <button class="cover" id="cover" aria-pressed="false" aria-label="Turn the book over">
+        <span class="cover-in">
+          <img class="face" src="assets/cover-front.jpg" width="900" height="1447" alt="Front cover of Looking Past the Render by Justin Samuel James" loading="lazy">
+          <span class="edge"></span>
+          <span class="face back"><span>Everything you have ever experienced arrived filtered. Your biology decided what you were allowed to perceive. Your culture decided what it meant. Your institutions decided what it was safe to question.</span><span>You are not seeing the world. You are seeing a render.</span><span>What's on the other side of the filter?</span></span>
+        </span>
+      </button>
+      <div class="book-text">
+        <h2 class="big" data-in>Looking Past the Render</h2>
+        <p class="sub">Consciousness, Civilisation and the Signal Beneath the Noise</p>
+        <p>What if the reality you experience is not reality itself, but a model constructed by your brain?</p>
+        <p>The book crosses quantum physics, ancient archaeology, neuroscience, philosophy of mind and artificial intelligence to look at where perception ends and reality begins.</p>
+        <p class="row"><a class="btn dark" href="https://amzn.in/d/0htf2dtb"><span id="buy">Pre-order on Amazon</span><i class="ic out"></i></a><button class="btn line" id="flip">Read the back cover</button></p>
+        <p class="soft" id="release">Paperback and Kindle. Releases around 22 January 2027.</p>
+      </div>
+    </div>
+    <img class="art" src="assets/render-art.png" alt="" loading="lazy">
+  </section>
+
+  <section class="green card" id="companies">
+    <div class="wrap">
+      <h2 class="big" data-in>Companies</h2>
+      <div class="cos">
+        <article class="co parent">
+          <div><h3>Mindcraft Productionz</h3><p class="soft">Chief Quality Officer</p><p>Creative standards across the company's productions, and lead on projects including the podcast <a href="https://www.youtube.com/@42PodCatcher">42 PodCatcher</a>.</p></div>
+          <div class="child"><h3>Mindcraft Records</h3><p class="soft">Music producer</p><p>The music vertical of Mindcraft Productionz. Selecting and producing new music, and supporting upcoming artists.</p></div>
+        </article>
+        <article class="co"><h3>The Soul Stories</h3><p class="soft">Co-founder</p><p>Destination wedding photography and films.</p><p class="row"><a class="btn line" href="https://www.instagram.com/thesoulstories.in">See the work<i class="ic out"></i></a></p></article>
+      </div>
+      <div class="about" id="about">
+        <h2 class="big" data-in>About</h2>
+        <dl>
+          <div><dt>Film</dt><dd>Director and editor. Ad films, documentaries, music videos and short films, including ten films for Viacom18 for the 2022 FIFA World Cup</dd></div>
+          <div><dt>Music</dt><dd>Composer and producer. Co-founder of the band Meet the JB</dd></div>
+          <div><dt>Writing</dt><dd>Looking Past the Render, 2027</dd></div>
+          <div><dt>Selected clients</dt><dd>Bhima, Sangeetha, M.O.D, Hyatt, CGH Earth, Happenstance, Odyssia, Azad, KP Namboothiris, Peni</dd></div>
+          <div><dt>Earlier credits</dt><dd>Justin James</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="end card" id="contact">
+    <video data-loop data-src="dusk" poster="assets/dusk.jpg" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <div class="wrap end-in">
+      <h2 class="huge" data-in>Start a conversation</h2>
+      <p class="row"><a class="btn light" href="mailto:77justinjames@gmail.com">77justinjames@gmail.com<i class="ic out"></i></a><button class="btn line" id="copy">Copy email</button></p>
+      <p class="social"><a href="https://www.instagram.com/77justinjames">Instagram</a><a href="https://www.youtube.com/@JustinJames77">YouTube</a><a href="https://open.spotify.com/artist/0igDiEEgPxCYFSvygQbxoP">Spotify</a></p>
+    </div>
+  </section>
+</main>
+
+<div class="peek" id="peek" aria-hidden="true"><img alt=""><video muted loop playsinline hidden></video></div>
+
+<dialog class="cinema" id="cinema" aria-labelledby="cinTitle">
+  <button class="cin-close" id="cinClose">Close</button>
+  <div class="cin-frame" id="cinFrame"></div>
+  <div class="cin-info">
+    <div><h2 id="cinTitle"></h2><p id="cinClient" class="soft"></p></div>
+    <div><p id="cinText"></p><p id="cinCredit" class="soft"></p><p id="cinLinks" class="row"></p></div>
+    <div class="arrows"><button id="cinPrev" aria-label="Previous film"><i class="ic left"></i></button><button id="cinNext" aria-label="Next film"><i class="ic"></i></button></div>
+  </div>
+</dialog>
+
+<aside class="dock" id="dock" aria-label="Music player" hidden>
+  <div class="dock-video"><div id="dockPlayer"></div></div>
+  <div class="dock-row"><p><strong id="dockTitle"></strong><span id="dockArtist"></span></p><button id="dockNext" aria-label="Next song"><i class="ic"></i></button><button id="dockClose" aria-label="Close player"><i class="ic x"></i></button></div>
+</aside>
+
+<script src="works.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
